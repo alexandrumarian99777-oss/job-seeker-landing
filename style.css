@@ -1,0 +1,198 @@
+/* === GLOBAL RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #fdfdfd;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #2b59ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #2b59ff;
+}
+
+/* === HERO === */
+.hero {
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1591012911206-f5fbc9f88f64?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background: #2b59ff;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1d3ecf;
+}
+
+/* === ABOUT === */
+.about {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 1.5rem;
+  color: #2b59ff;
+}
+
+/* === SKILLS === */
+.skills {
+  padding: 4rem 0;
+}
+
+.skills h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2b59ff;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill h4 {
+  margin-bottom: 0.5rem;
+}
+
+.skill-bar {
+  background: #eee;
+  border-radius: 30px;
+  overflow: hidden;
+  height: 15px;
+}
+
+.skill-fill {
+  height: 100%;
+  border-radius: 30px;
+}
+
+/* Fill colors / widths */
+.html-fill { width: 90%; background: #e34f26; }
+.js-fill { width: 80%; background: #f0db4f; }
+.react-fill { width: 70%; background: #61dafb; }
+.node-fill { width: 60%; background: #3c873a; }
+
+/* === EXPERIENCE === */
+.experience {
+  padding: 4rem 0;
+  background: #f9f9f9;
+}
+
+.experience h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2b59ff;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.job {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* === FOOTER === */
+.footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero h2 { font-size: 2.2rem; }
+  .nav-links { gap: 1rem; }
+}
